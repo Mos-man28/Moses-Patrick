@@ -1,0 +1,104 @@
+body{
+    justify-items: center;
+    background-color: white;
+}
+
+input[type="search"]{
+    width: 1000px;
+    height: 40px;
+    border-radius: 5px;
+    border: 1px solid;
+    padding: 10px 10px;
+    -webkit-box-shadow:0 30px 60px 0 rgba(0,0,0.3);
+    box-shadow:0 30px 60px 0 rgba(0,0,0,0.3);
+}
+
+.bar{
+    position: sticky;
+    top: 0;
+    width: 100%;
+    z-index: 999;
+}
+
+.barcontainer{
+    display: flex;
+
+}
+
+.navmenu{
+
+    display: none;
+    position: absolute;
+    top: 100;
+    flex-direction: column;
+    z-index: 1000;
+    background-color: black;
+}
+
+#content1{
+    background-color: white;
+    border-radius: 10px;
+    -webkit-box-shadow:0 30px 60px 0 rgba(0,0,0.3);
+    box-shadow:0 30px 60px 0 rgba(0,0,0,0.3);
+    text-align: center;
+    width: 20%;
+}
+
+#content2{
+    background-color: white;
+    border-radius: 10px;
+    -webkit-box-shadow:0 30px 60px 0 rgba(0,0,0.3);
+    box-shadow:0 30px 60px 0 rgba(0,0,0,0.3);
+    text-align: center;
+    width: 20%;
+}
+
+#content3{
+    background-color: white;
+    border-radius: 10px;
+    -webkit-box-shadow:0 30px 60px 0 rgba(0,0,0.3);
+    box-shadow:0 30px 60px 0 rgba(0,0,0,0.3);
+    text-align: center;
+    width: 20%;
+}
+
+
+.container1{
+    background-color: darkslategrey;
+    border-radius: 10px;
+    -webkit-box-shadow:0 30px 60px 0 rgba(0,0,0.3);
+    box-shadow:0 30px 60px 0 rgba(0,0,0,0.3);
+    text-align: center;
+    width: 20%;
+    height: 220px;
+}
+
+#pack1{
+    background-color: slategrey;
+    border-radius: 10px;
+    -webkit-box-shadow:0 30px 60px 0 rgba(0,0,0.3);
+    box-shadow:0 30px 60px 0 rgba(0,0,0,0.3);
+    text-align: center;
+    width: 260px;
+    position: absolute
+}
+
+#pack2{
+    background-color:slategrey ;
+    border-radius: 10px;
+    -webkit-box-shadow:0 30px 60px 0 rgba(0,0,0.3);
+    box-shadow:0 30px 60px 0 rgba(0,0,0,0.3);
+    text-align: center;
+    width: 20%;
+    position: absolute
+}
+
+#pack3{
+    background-color: slategrey;
+    border-radius: 10px;
+    -webkit-box-shadow:0 30px 60px 0 rgba(0,0,0.3);
+    box-shadow:0 30px 60px 0 rgba(0,0,0,0.3);
+    text-align: center;
+    width: 20%;
+    position: absolute
+}

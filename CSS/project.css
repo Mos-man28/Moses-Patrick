@@ -1,0 +1,152 @@
+h1{
+    text-align: center;
+}
+
+h2{
+    text-align: center;
+}
+
+.formContent{
+    text-align: center; 
+}
+
+form{
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+}
+
+.first{
+    text-align: center; 
+    background-color: #f6f6f6;
+    border: none;
+    color:#0d0d00;
+    padding: 15px 32px;
+    text-align: center;
+    display: inline-block;
+    text-decoration: none;
+    font-size: 16px;
+    margin: 20px;
+    width: 70%;
+    -webkit-border-radius:5px 5px 5px 5px;
+    border-radius:5px 5px 5px 5px; 
+}
+.last{
+    text-align: center; 
+    background-color: #f6f6f6;
+    border: none;
+    color:#0d0d00;
+    padding: 15px 32px;
+    text-align: center;
+    display: inline-block;
+    text-decoration: none;
+    font-size: 16px;
+    margin: 20px;
+    width: 70%;
+    border: 2px solid #f6f6f6;
+    -webkit-border-radius:5px 5px 5px 5px;
+    border-radius:5px 5px 5px 5px;
+}
+
+.email{
+    text-align: center; 
+    background-color: #f6f6f6;
+    border: none;
+    color:#0d0d00;
+    padding: 15px 32px;
+    text-align: center;
+    display: inline-block;
+    text-decoration: none;
+    font-size: 16px;
+    margin: 20px;
+    width: 70%;
+    -webkit-border-radius:5px 5px 5px 5px;
+    border-radius:5px 5px 5px 5px;
+}
+
+.user{
+    text-align: center; 
+    background-color: #f6f6f6;
+    border: none;
+    color:#0d0d00;
+    padding: 15px 32px;
+    text-align: center;
+    display: inline-block;
+    text-decoration: none;
+    font-size: 16px;
+    margin: 20px;
+    width: 70%;
+    -webkit-border-radius:5px 5px 5px 5px;
+    border-radius:5px 5px 5px 5px;
+}
+
+.pass{
+    text-align: center; 
+    background-color: #f6f6f6;
+    border: none;
+    color:#0d0d00;
+    padding: 15px 32px;
+    text-align: center;
+    display: inline-block;
+    text-decoration: none;
+    font-size: 16px;
+    margin: 20px;
+    width: 70%;
+    -webkit-border-radius:5px 5px 5px 5px;
+    border-radius:5px 5px 5px 5px;
+}
+
+.login{
+    display: flex;
+}
+
+.join{
+    text-align: center; 
+    background-color: black;
+    border: none;
+    color:white;
+    padding: 20px 40px;
+    display: inline-block;
+    text-decoration: none;
+    font-size: 16px;
+    margin: 20px;
+    width: 70%;
+    -webkit-border-radius:5px 5px 5px 5px;
+    border-radius:5px 5px 5px 5px;
+    display: flex;
+}
+
+.fig{
+    height: 6px;
+}
+.container2{
+    display: flex;
+   flex-direction: row;
+}
+.figure{
+    
+    background-position: center;
+}
+
+.figure{
+    background-image: url(../IMG/PDF\ FIGURE\ 02.png);
+    height: 120vh;
+    width: 45vw;
+    background-position: center;
+    background-size: cover;
+    padding: 30px;
+}
+
+input[type=button],
+input[type=submit],
+input[type=reset]{
+    width: 100%;
+    height: 45px;
+    border-radius: 5px;
+    border: none;
+    margin-top: 30px;
+}
+
+.input{
+    display: flex;
+}
